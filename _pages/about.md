@@ -23,6 +23,10 @@ redirect_from:
   <div class="home-section-content">
   <div class="home-compact">
     <div class="home-compact-item">
+      <strong>October 2026</strong>
+      <p>Our <a href="/publications/npjDigitalMedicine2026_PSMAFusion/">multicentre benchmark of PSMA PET/CT and mpMRI fusion for prostate cancer diagnosis</a> was published in <em>npj Digital Medicine</em>.</p>
+    </div>
+    <div class="home-compact-item">
       <strong>September 2026</strong>
       <p>Our work on <a href="/publications/npjPrecisionOncology2026_ClinicalTrajectories/">LLM-based reconstruction of longitudinal clinical trajectories in chronic liver disease</a> was published in <em>npj Precision Oncology</em>.</p>
     </div>
@@ -38,14 +42,14 @@ redirect_from:
       <strong>August 2026</strong>
       <p>A £100,000 <a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">Early Detection and Diagnosis Committee Primer Award</a> was funded for multimodal pathology foundation models, with Zeyu as Principal Investigator.</p>
     </div>
-    <div class="home-compact-item">
-      <strong>August 2026</strong>
-      <p><a href="/publications/Bioinformatics2026_LFFA/">LFFA</a> was published in <em>Bioinformatics</em>.</p>
-    </div>
   </div>
   <details class="home-more">
     <summary><span class="home-more-show">View all</span><span class="home-more-hide">Show less</span></summary>
     <div class="home-compact">
+    <div class="home-compact-item">
+      <strong>August 2026</strong>
+      <p><a href="/publications/Bioinformatics2026_LFFA/">LFFA</a> was published in <em>Bioinformatics</em>.</p>
+    </div>
     <div class="home-compact-item">
       <strong>July 2026</strong>
       <p><a href="/publications/IntelligentOncology2026_FMReview/">A review on multiscale computational pathology</a> was published in <em>Intelligent Oncology</em>.</p>
