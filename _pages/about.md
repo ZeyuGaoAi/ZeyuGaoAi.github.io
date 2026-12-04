@@ -24,7 +24,7 @@ redirect_from:
   <div class="home-compact">
     <div class="home-compact-item">
       <strong>December 2026</strong>
-      <p><a href="/publications/NatureHealth2026_RADAR/">RADAR</a>, our work on AI-assisted kidney cancer screening using non-contrast CT, was published in <em>Nature Health</em>, with Zeyu as corresponding author.</p>
+      <p><a href="/publications/NatureHealth2026_RADAR/">RADAR</a>, our work on AI-assisted kidney cancer screening using non-contrast CT, was published in <em>Nature Health</em>.</p>
     </div>
     <div class="home-compact-item">
       <strong>October 2026</strong>
