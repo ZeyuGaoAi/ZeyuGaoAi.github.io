@@ -23,6 +23,10 @@ redirect_from:
   <div class="home-section-content">
   <div class="home-compact">
     <div class="home-compact-item">
+      <strong>December 2026</strong>
+      <p><a href="/publications/NatureHealth2026_RADAR/">RADAR</a>, our work on AI-assisted kidney cancer screening using non-contrast CT, was published in <em>Nature Health</em>, with Zeyu as corresponding author.</p>
+    </div>
+    <div class="home-compact-item">
       <strong>October 2026</strong>
       <p>Our <a href="/publications/npjDigitalMedicine2026_PSMAFusion/">multicentre benchmark of PSMA PET/CT and mpMRI fusion for prostate cancer diagnosis</a> was published in <em>npj Digital Medicine</em>.</p>
     </div>
@@ -38,14 +42,14 @@ redirect_from:
       <strong>August 2026</strong>
       <p><a href="/publications/NatCommun2026_ALPaCA/">ALPaCA</a> was published in <em>Nature Communications</em>.</p>
     </div>
-    <div class="home-compact-item">
-      <strong>August 2026</strong>
-      <p>A £100,000 <a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">Early Detection and Diagnosis Committee Primer Award</a> was funded for multimodal pathology foundation models, with Zeyu as Principal Investigator.</p>
-    </div>
   </div>
   <details class="home-more">
     <summary><span class="home-more-show">View all</span><span class="home-more-hide">Show less</span></summary>
     <div class="home-compact">
+    <div class="home-compact-item">
+      <strong>August 2026</strong>
+      <p>A £100,000 <a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">Early Detection and Diagnosis Committee Primer Award</a> was funded for multimodal pathology foundation models, with Zeyu as Principal Investigator.</p>
+    </div>
     <div class="home-compact-item">
       <strong>August 2026</strong>
       <p><a href="/publications/Bioinformatics2026_LFFA/">LFFA</a> was published in <em>Bioinformatics</em>.</p>
@@ -91,6 +95,11 @@ redirect_from:
   <summary class="home-section-summary"><h2>Featured Publications</h2></summary>
   <div class="home-section-content">
 <div class="home-card-grid">
+    <article class="home-card">
+      <div class="home-card-meta"><img class="home-venue-icon" src="/images/venue-badges/nature-health.svg" alt="Nature Health badge"> <span>2026</span></div>
+      <h3><a href="/publications/NatureHealth2026_RADAR/">RADAR</a></h3>
+      <p>A two-stage AI framework for kidney cancer screening on non-contrast CT, externally validated in 3,999 screening participants and detecting all 13 histologically confirmed cancers.</p>
+    </article>
     <article class="home-card">
       <div class="home-card-meta"><img class="home-venue-icon" src="/images/venue-badges/neurips.svg" alt="NeurIPS badge"> <span>2026</span></div>
       <h3><a href="/publications/NeurIPS2026_TMEvolve/">TMEvolve</a></h3>
