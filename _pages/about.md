@@ -10,7 +10,7 @@ redirect_from:
   <div class="home-kicker">Computational Pathology and Multimodal AI</div>
   <h1>Zeyu Gao</h1>
   <p class="home-lead">I am a postdoctoral researcher in the Department of Oncology at the University of Cambridge, affiliated with the <a href="https://www.crispinlab.com/">Crispin Lab</a>, the CRUK Cambridge Centre, and the Early Cancer Institute. My work develops machine learning methods for whole-slide pathology, multimodal foundation models, spatial omics, and clinically relevant prediction from histopathology.</p>
-  <p class="home-meta">Current research support from GE HealthCare.</p>
+  <p class="home-meta">Current research support from Cancer Research UK (CRUK). Previously supported by GE HealthCare (2023&ndash;2026).</p>
   <div class="home-actions">
     <a class="home-button" href="/publications/">View Publications</a>
     <a class="home-button is-secondary" href="/talks/">View Talks</a>
