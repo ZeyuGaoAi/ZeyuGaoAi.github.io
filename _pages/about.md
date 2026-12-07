@@ -24,6 +24,10 @@ redirect_from:
   <div class="home-compact">
     <div class="home-compact-item">
       <strong>December 2026</strong>
+      <p><a href="/publications/NatureHealth2026_RADAR/">RADAR</a> received coverage from major UK media, including <a href="https://www.bbc.co.uk/news/articles/c6z0kp2k2nmro">BBC News</a>, <a href="https://www.bbc.co.uk/sounds/play/m0034y8h">BBC Radio 4's World at One</a> (from 35:17), <a href="http://my.tvey.es/Do64W">ITV Anglia</a>, <a href="https://www.independent.co.uk/news/uk/home-news/kidney-cancer-symptoms-ai-ct-screening-b3095979.html">The Independent</a>, and <a href="https://www.lbc.co.uk/article/cancer-ai-screening-kidney-tool-5Hjdp4w_2/">LBC</a>. Further coverage: <a href="https://www.rte.ie/news/newslens/2026/1204/1601668-ai-kidney-tool/">RT&Eacute; (Ireland)</a>, <a href="https://www.insideprecisionmedicine.com/topics/patient-care/ai-tool-shows-promise-for-kidney-cancer-screening/">Inside Precision Medicine</a>, and <a href="https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial">University of Cambridge</a>.</p>
+    </div>
+    <div class="home-compact-item">
+      <strong>December 2026</strong>
       <p><a href="/publications/NatureHealth2026_RADAR/">RADAR</a>, our work on AI-assisted kidney cancer screening using non-contrast CT, was published in <em>Nature Health</em>.</p>
     </div>
     <div class="home-compact-item">
@@ -38,14 +42,14 @@ redirect_from:
       <strong>September 2026</strong>
       <p><a href="/publications/NeurIPS2026_TMEvolve/">TMEvolve</a> and <a href="/publications/NeurIPS2026_PathNavigate/">PathNavigate</a> were accepted to NeurIPS 2026.</p>
     </div>
-    <div class="home-compact-item">
-      <strong>August 2026</strong>
-      <p><a href="/publications/NatCommun2026_ALPaCA/">ALPaCA</a> was published in <em>Nature Communications</em>.</p>
-    </div>
   </div>
   <details class="home-more">
     <summary><span class="home-more-show">View all</span><span class="home-more-hide">Show less</span></summary>
     <div class="home-compact">
+    <div class="home-compact-item">
+      <strong>August 2026</strong>
+      <p><a href="/publications/NatCommun2026_ALPaCA/">ALPaCA</a> was published in <em>Nature Communications</em>.</p>
+    </div>
     <div class="home-compact-item">
       <strong>August 2026</strong>
       <p>A £100,000 <a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">Early Detection and Diagnosis Committee Primer Award</a> was funded for multimodal pathology foundation models, with Zeyu as Principal Investigator.</p>
