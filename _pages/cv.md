@@ -55,7 +55,7 @@ Funding
   
 Service and leadership
 ======
-* Reviewer for Nature, Nature Cancer, NPJ Digital Medicine, ICML, and NeurIPS.
+* Reviewer for Nature, Nature Cancer, Nature Communications, npj Digital Medicine, ICML, NeurIPS, CVPR, and ICLR.
 * Core Member, Working Group on “AI for Multi-Omics” and “Early Cancer Detection,” European Society of AI for Cancer Research, 2025-present.
 * Guest Editor, IEEE Transactions on Affective Computing, [Special Issue on Can AI Care? Affective LLMs for the Future of Mental Health](https://www.computer.org/digital-library/journals/ta/can-ai-care-mental-health)
 * Organizer, [International Workshop on Artificial Intelligence for Precision Medicine (BIBM)](https://ai-precmed.github.io/)
