@@ -49,7 +49,7 @@ Teaching
 Funding
 ======
 * UKRI AI Research Resource (AIRR) Gateway project on Isambard-AI, Principal Investigator (13,500 GPU hours, NVIDIA GH200, approx. £27,000 in compute value), 2026.
-* [CRUK Early Detection and Diagnosis Research Committee](https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards) (EDDPMA-May26/100010), £100,000, 2026-2027, Principal Investigator.
+* [CRUK Early Detection and Diagnosis Research Committee](https://www.medschl.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards) (EDDPMA-May26/100010), £100,000, 2026-2027, Principal Investigator.
 * The Royal Society Research Grants 2025 Round 2, £30,000, Co-Led.
 * EPSRC-funded high-performance computing project, Key Investigator (40,000 GPU hours, NVIDIA A100, approx. £20,000 in compute value).
   

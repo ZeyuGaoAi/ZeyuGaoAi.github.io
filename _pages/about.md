@@ -52,7 +52,7 @@ redirect_from:
     </div>
     <div class="home-compact-item">
       <strong>August 2026</strong>
-      <p>A £100,000 <a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">Early Detection and Diagnosis Committee Primer Award</a> was funded for multimodal pathology foundation models, with Zeyu as Principal Investigator.</p>
+      <p>A £100,000 <a href="https://www.medschl.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">Early Detection and Diagnosis Committee Primer Award</a> was funded for multimodal pathology foundation models, with Zeyu as Principal Investigator.</p>
     </div>
     <div class="home-compact-item">
       <strong>August 2026</strong>
@@ -219,7 +219,7 @@ redirect_from:
   <div class="home-section-content">
 <ul>
         <li>UKRI AI Research Resource (AIRR) Gateway project on Isambard-AI, Principal Investigator (13,500 GPU hours, NVIDIA GH200, approx. £27,000 in compute value), 2026.</li>
-        <li><a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">CRUK Primer Award</a>, Principal Investigator (£100,000, 2026-2027).</li>
+        <li><a href="https://www.medschl.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">CRUK Primer Award</a>, Principal Investigator (£100,000, 2026-2027).</li>
         <li>The Royal Society Research Grants 2025 Round 2, Co-Led (£30,000).</li>
         <li>EPSRC-funded high-performance computing project, Key Investigator (40,000 GPU hours, NVIDIA A100, approx. £20,000 in compute value).</li>
         <li>Postdoctoral Fellow, Trinity College Cambridge (2024-2026).</li>
