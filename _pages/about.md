@@ -218,6 +218,7 @@ redirect_from:
   <summary class="home-section-summary"><h2>Selected Honors</h2></summary>
   <div class="home-section-content">
 <ul>
+        <li>UKRI AI Research Resource (AIRR) Gateway project on Isambard-AI, Principal Investigator (13,500 GPU hours, NVIDIA GH200), 2026.</li>
         <li><a href="https://www.earlycancer.cam.ac.uk/news/eci-researchers-receive-cruk-primer-awards">CRUK Primer Award</a>, Principal Investigator (£100,000, 2026-2027).</li>
         <li>The Royal Society Research Grants 2025 Round 2, Co-Led (£30,000).</li>
         <li>EPSRC-funded high-performance computing project, Key Investigator (40,000 GPU hours, approx. £20,000).</li>

@@ -42,6 +42,8 @@ Teaching
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
+
+* Gave an [invited lecture on multimodal AI in cancer medicine](/talks/2026-12-MPhil-Therapeutic-Sciences/) for the MPhil in Therapeutic Sciences at the University of Cambridge on 8 December 2026.
 * Project supervisor, MPhil in Data Intensive Science (Department of Physics, University of Cambridge), 2023-2025. Supervised 10 master students in total.
 
 Funding
